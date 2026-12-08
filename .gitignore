@@ -1,0 +1,17 @@
+.streamlit/secrets.toml
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.csv
+*.log
+*.tmp
+*.sqlite*
+/data/
+/datos/
+/downloads/
+/.streamlit/cache/
+/.playwright/
