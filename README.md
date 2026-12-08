@@ -4,6 +4,8 @@ Observatorio interactivo de objetos cercanos a la Tierra.
 
 **Ian Azael Hernandez Silva** · Universidad Politécnica de Querétaro · Herramientas de Visualización (IDIA224) · Unidad III
 
+[Abrir el tablero publicado](https://neo-observatory.streamlit.app/)
+
 ## Ejecución local
 
 El proyecto usa Python 3.14. En Lifelya se verificó con Python 3.14.4.
@@ -49,11 +51,16 @@ La caché en memoria dura 24 horas. Los filtros actúan sobre el conjunto valida
 
 Pytest y Streamlit AppTest comprueban la lógica y las interacciones con respuestas controladas. La segunda orden llama a NASA con la llave local y muestra únicamente los conteos agregados.
 
-## Validación local
+## Validación y resultados
 
-La consulta real a NASA NeoWs para el periodo del 1 de septiembre al 30 de noviembre de 2026 devolvió **507 registros originales y 507 aproximaciones válidas**, con 0 descartes y 0 duplicados. El resultado corresponde a la validación del tablero con la llave local. La consulta puede cambiar si NASA actualiza su catálogo.
+El tablero publicado mostró **507 registros originales y 507 aproximaciones válidas**, con 0 descartes y 0 duplicados, del 1 de septiembre al 30 de noviembre de 2026. Se observaron 505 asteroides únicos, 58 de ellos clasificados como potencialmente peligrosos. La velocidad relativa media fue de 50.421 km/h y la distancia mínima de aproximación fue de 1.813.910 km.
 
-Se verificaron en escritorio las cuatro gráficas, los cinco indicadores y los filtros. Las 35 pruebas automatizadas pasaron con Python 3.14.4 y `pip check` confirmó que las dependencias instaladas son coherentes.
+- **Distribución.** El intervalo de 5,17 a 203,05 m reunió 374 aproximaciones.
+- **Comparación.** La categoría «Pequeño» concentró 189 aproximaciones.
+- **Relación.** La correlación de Pearson entre diámetro y velocidad fue positiva débil (r = 0,28).
+- **Evolución.** La semana del 19 de octubre de 2026 tuvo el máximo del periodo, con 48 aproximaciones.
+
+Se verificaron en escritorio las cuatro gráficas, los cinco indicadores y los filtros. Las 35 pruebas automatizadas pasaron con Python 3.14.4 y `pip check` confirmó que las dependencias instaladas son coherentes. Los resultados corresponden a la consulta mostrada el 7 de diciembre de 2026. Pueden cambiar si NASA actualiza su catálogo.
 
 ## Publicación
 
@@ -64,4 +71,4 @@ git check-ignore -v .streamlit/secrets.toml
 .venv/bin/python -m scripts.auditar_token
 ```
 
-Configura el repositorio público `nekoscript-exe/NEO-Observatory` y el punto de entrada `app.py` en [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy). Selecciona Python 3.14 y agrega `mi_token` en Secrets. La fase final incluye verificar el acceso público por datos móviles, capturar el tablero con datos reales y preparar `reporte.pdf` con los enlaces y la interpretación de las cuatro gráficas.
+El tablero se publica desde `main` en el repositorio público `nekoscript-exe/NEO-Observatory`, con `app.py` como punto de entrada. Para reproducir el despliegue, selecciona Python 3.14 y agrega `mi_token` en Secrets. [Documentación de Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
