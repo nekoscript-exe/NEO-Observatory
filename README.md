@@ -4,7 +4,7 @@ Observatorio interactivo de objetos cercanos a la Tierra.
 
 **Ian Azael Hernandez Silva** · Universidad Politécnica de Querétaro · Herramientas de Visualización (IDIA224) · Unidad III
 
-[Abrir el tablero publicado](https://neo-observatory.streamlit.app/)
+[Abrir el tablero publicado](https://neo-observatory.streamlit.app/) · [Leer el reporte académico](reporte.pdf) · [Ver la captura completa](evidencias/tablero-produccion.png)
 
 ## Ejecución local
 

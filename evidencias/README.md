@@ -1,3 +1,3 @@
 # Evidencias de validación
 
-La captura para el reporte se incorporará después de abrir el tablero en el navegador con datos reales de NASA NeoWs. La evidencia debe mostrar los filtros, los cinco indicadores y las cuatro gráficas, sin exponer el secreto local.
+[Captura completa del tablero publicado](tablero-produccion.png), tomada el 7 de diciembre de 2026. Muestra el periodo del 1 de septiembre al 30 de noviembre de 2026, las cinco categorías seleccionadas, todos los niveles de peligrosidad, los cinco indicadores y las cuatro gráficas. La misma captura se incluye en el [reporte académico](../reporte.pdf).
